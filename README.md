@@ -1,6 +1,6 @@
 ### Matthew Alberto
 
-Software engineer and legal engineer from Sydney, Australia. I build agents that run on their own and do real work, and the guardrails that keep them safe. Co-founder of [Legaseek](https://legaseek.ai), legal AI for donor-restricted gifts and endowments at US colleges and universities.
+Software engineer and legal engineer from Sydney, Australia. I build agents that run on their own and do real work, and the guardrails that keep them safe. Co-founder of [Munchmon](https://munchmon.com), an app that turns a photo of a child's marked homework into a few minutes of daily practice built from their own mistakes, with a creature they raise.
 
 - **Now:** almost everything I build, I build with Claude Code. My private agent workspace has more than 4,500 commits co-authored with Claude Code since May 2026: scheduled headless agents, 100+ reusable skills, git-tracked memory and hooks that block repeat mistakes.
 - **Before:** founding software engineering team at Fluent Forever ($0 to $2.5M ARR, Series A), and 15 years engineering the software systems Australian charities and foundations use to receive and receipt gifts online.
