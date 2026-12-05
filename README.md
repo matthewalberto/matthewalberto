@@ -4,7 +4,7 @@ Software engineer building learning apps and games. I work mostly in Python and 
 
 **Now:** building [Munchmon](https://munchmon.com), an Android app (Flutter) that turns a photo of a child's marked homework into a few minutes of daily review and game practice built from their own mistakes. Not released yet; there is a waitlist.
 
-**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR while I was there. With my co-founder I run Speakada, which sells Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
+**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR while I was there. With my co-founder I ran [Speakada](https://speakada.com), which sold Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
 
 #### Open-source contributions
 
@@ -30,7 +30,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10706](https://github.com/RaspberryPiFoundation/blockly/pull/10706) | Dropdown options that share a first word are shortened the same way whatever their order. | Merged 2026 |
 | [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#15894](https://github.com/learningequality/kolibri/pull/15894) | Coach notifications reject an invalid result limit with a clear error instead of a server error. | Merged 2026 |
 
-##### Spaced repetition
+##### Spaced repetition learning
 
 | Project | What the fix does | Status |
 |---|---|---|
@@ -80,10 +80,10 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [agent-worktree-merge-drivers](https://github.com/matthewalberto/agent-worktree-merge-drivers) | Git merge drivers so parallel agents can append to the same logs and tables without conflicts |
 | [eval-tasks](https://github.com/matthewalberto/eval-tasks) | Evaluation tasks for AI coding agents, built from real changes in my own repos |
 | [transcript-fetch](https://github.com/matthewalberto/transcript-fetch) | Timestamped transcripts from captions, with a local Whisper fallback |
-| [media-prep](https://github.com/matthewalberto/media-prep) | Even out loudness and fit videos under upload size limits |
+| [agent-os-starter](https://github.com/matthewalberto/agent-os-starter) | A template for a Claude Code workspace where agents do recurring work and learn from corrections |
 
-Other tools: [agent-os-starter](https://github.com/matthewalberto/agent-os-starter), [a11y-gate](https://github.com/matthewalberto/a11y-gate), [claim-lint](https://github.com/matthewalberto/claim-lint), [email-auth-audit](https://github.com/matthewalberto/email-auth-audit), [windows-ocr-cli](https://github.com/matthewalberto/windows-ocr-cli).
+Other tools: [media-prep](https://github.com/matthewalberto/media-prep), [a11y-gate](https://github.com/matthewalberto/a11y-gate), [claim-lint](https://github.com/matthewalberto/claim-lint), [email-auth-audit](https://github.com/matthewalberto/email-auth-audit), [windows-ocr-cli](https://github.com/matthewalberto/windows-ocr-cli).
 
-**Stack:** Flutter and Dart, Python, TypeScript and Node, Rust (for FSRS), Firebase and Google Cloud, Cloudflare.
+**Stack:** Python, TypeScript and Node, Flutter and Dart, Rust (for FSRS), Firebase and Google Cloud, Cloudflare.
 
 Most of my work is in private repos. Get in touch on [LinkedIn](https://www.linkedin.com/in/matthewalberto).
