@@ -1,27 +1,25 @@
 ### Matthew Alberto
 
-Software engineer building learning apps and games for kids. I work mostly in Flutter and Dart, Python and TypeScript, on Firebase and Google Cloud.
+Software engineer building learning apps and games. I work mostly in Python and TypeScript, Flutter and Dart, on Firebase and Google Cloud.
 
-**Now:** building [Munchmon](https://munchmon.com), an Android app (Flutter) that turns a photo of a child's marked homework into a few minutes of daily practice built from their own mistakes, with a creature they raise. Not released yet; there is a waitlist.
+**Now:** building [Munchmon](https://munchmon.com), an Android app (Flutter) that turns a photo of a child's marked homework into a few minutes of daily review and game practice built from their own mistakes. Not released yet; there is a waitlist.
 
-**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR while I was there. With my co-founder I run Speakada, which sells Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL.
-
-**How I work:** small, tested changes, usually with AI coding agents that I review before anything ships. Based in Tainan, Taiwan.
+**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR while I was there. With my co-founder I run Speakada, which sells Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
 
 #### Open-source contributions
 
-Fixes merged into tools that games and learning apps are built on. Each one starts from a bug I found, with a test that fails before the fix.
+Fixes merged into tools that games and learning apps are built on. Each one starts from a bug I found. I add a test that reproduces the bug, then the fix that makes the test pass.
 
 ##### Games
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [Flame](https://github.com/flame-engine/flame) [#4214](https://github.com/flame-engine/flame/pull/4214) | Text boxes can limit how many lines they show, with box size and typing effect following the limit. | Merged 2026 |
-| [Flame](https://github.com/flame-engine/flame) [#4230](https://github.com/flame-engine/flame/pull/4230) | Combining two text styles keeps what the second leaves unset, instead of resetting it to defaults. | Merged 2026 |
-| [Flame](https://github.com/flame-engine/flame) [#4241](https://github.com/flame-engine/flame/pull/4241) | A timer set to tick a fixed number of times really restarts when started again. | Merged 2026 |
-| [Flame](https://github.com/flame-engine/flame) [#4256](https://github.com/flame-engine/flame/pull/4256) | Background music stays stopped when it is stopped while the track is still loading. | Merged 2026 |
-| [Flame](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged 2026 |
-| [Flame](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4214](https://github.com/flame-engine/flame/pull/4214) | Text boxes can limit how many lines they show, with box size and typing effect following the limit. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4230](https://github.com/flame-engine/flame/pull/4230) | Combining two text styles keeps what the second leaves unset, instead of resetting it to defaults. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4241](https://github.com/flame-engine/flame/pull/4241) | A timer set to tick a fixed number of times really restarts when started again. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4256](https://github.com/flame-engine/flame/pull/4256) | Background music stays stopped when it is stopped while the track is still loading. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged 2026 |
 
 ##### Kids' coding and learning platforms
 
