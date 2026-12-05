@@ -4,7 +4,7 @@ Software engineer building learning apps and games. I work mostly in Python and 
 
 **Now:** building [Munchmon](https://munchmon.com), an Android app (Flutter) that turns a photo of a child's marked homework into a few minutes of daily review and game practice built from their own mistakes. Not released yet; there is a waitlist.
 
-**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR while I was there. With my co-founder I ran [Speakada](https://speakada.com), which sold Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
+**Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR (Series A) while I was there. With my co-founder I ran [Speakada](https://speakada.com), which sold Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
 
 #### Open-source contributions
 
