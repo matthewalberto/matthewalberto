@@ -2,7 +2,7 @@
 
 Software engineer building learning apps and games. I work mostly in Python and TypeScript, Flutter and Dart, on Firebase and Google Cloud.
 
-**Now:** building [Munchmon](https://munchmon.com), an Android app (Flutter) that turns a photo of a child's marked homework into a few minutes of daily review and game practice built from their own mistakes. Not released yet; there is a waitlist.
+**Now:** building [Munchmon](https://munchmon.com), a mobile app that turns a photo of a child's marked homework into a few minutes of daily review and game practice built from their own mistakes. Not released yet; there is a waitlist.
 
 **Before:** early engineer on the founding engineering team at Fluent Forever, a language-learning company; the company passed $2.5M ARR (Series A) while I was there. With my co-founder I ran [Speakada](https://speakada.com), which sold Anki flashcard decks for language learners, and I built [SpeakPrac](https://play.google.com/store/apps/details?id=com.speakprac.speakprac), a speaking-practice app on Google Play. I also hold a Master of Laws from UCL (London, UK) and a Bachelor of Arts (Economics and International Relations) from UNSW (Sydney, Australia).
 
@@ -79,8 +79,8 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [claude-code-guardrails](https://github.com/matthewalberto/claude-code-guardrails) | Claude Code hooks that stop an agent repeating a known mistake, each with a self-test |
 | [agent-worktree-merge-drivers](https://github.com/matthewalberto/agent-worktree-merge-drivers) | Git merge drivers so parallel agents can append to the same logs and tables without conflicts |
 | [eval-tasks](https://github.com/matthewalberto/eval-tasks) | Evaluation tasks for AI coding agents, built from real changes in my own repos |
-| [transcript-fetch](https://github.com/matthewalberto/transcript-fetch) | Timestamped transcripts from captions, with a local Whisper fallback |
 | [agent-os-starter](https://github.com/matthewalberto/agent-os-starter) | A template for a Claude Code workspace where agents do recurring work and learn from corrections |
+| [transcript-fetch](https://github.com/matthewalberto/transcript-fetch) | Timestamped transcripts from captions, with a local Whisper fallback |
 
 Other tools: [media-prep](https://github.com/matthewalberto/media-prep), [a11y-gate](https://github.com/matthewalberto/a11y-gate), [claim-lint](https://github.com/matthewalberto/claim-lint), [email-auth-audit](https://github.com/matthewalberto/email-auth-audit), [windows-ocr-cli](https://github.com/matthewalberto/windows-ocr-cli).
 
