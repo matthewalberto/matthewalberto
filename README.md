@@ -70,6 +70,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [TextArena](https://github.com/TextArena/TextArena) [#218](https://github.com/TextArena/TextArena/pull/218) | The SpellingBee word game now gives players the full set of distinct letters it promises, favoring common letters, instead of as few as 4 of 7. | Open |
 | [Harbor](https://github.com/harbor-framework/harbor) [#3751](https://github.com/harbor-framework/harbor/pull/3751) | The terminus-2 agent now says tmux is missing instead of "Error: None" in an offline task. | Open |
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Open |
 
 </details>
 
