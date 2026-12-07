@@ -29,6 +29,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10682](https://github.com/RaspberryPiFoundation/blockly/pull/10682) | Duplicating a nested block no longer pushes the original stack away. | Merged 2026 |
 | [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10706](https://github.com/RaspberryPiFoundation/blockly/pull/10706) | Dropdown options that share a first word are shortened the same way whatever their order. | Merged 2026 |
 | [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#15894](https://github.com/learningequality/kolibri/pull/15894) | Coach notifications reject an invalid result limit with a clear error instead of a server error. | Merged 2026 |
+| [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#16178](https://github.com/learningequality/kolibri/pull/16178) | Listing a group twice in an assignment no longer causes a server error. | Open |
 
 ##### Spaced repetition learning
 
