@@ -14,42 +14,42 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4214](https://github.com/flame-engine/flame/pull/4214) | Text boxes can limit how many lines they show, with box size and typing effect following the limit. | Merged 2026 |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4230](https://github.com/flame-engine/flame/pull/4230) | Combining two text styles keeps what the second leaves unset, instead of resetting it to defaults. | Merged 2026 |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4241](https://github.com/flame-engine/flame/pull/4241) | A timer set to tick a fixed number of times really restarts when started again. | Merged 2026 |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4256](https://github.com/flame-engine/flame/pull/4256) | Background music stays stopped when it is stopped while the track is still loading. | Merged 2026 |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged 2026 |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged 2026 |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4214](https://github.com/flame-engine/flame/pull/4214) | Text boxes can limit how many lines they show, with box size and typing effect following the limit. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4230](https://github.com/flame-engine/flame/pull/4230) | Combining two text styles keeps what the second leaves unset, instead of resetting it to defaults. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4241](https://github.com/flame-engine/flame/pull/4241) | A timer set to tick a fixed number of times really restarts when started again. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4256](https://github.com/flame-engine/flame/pull/4256) | Background music stays stopped when it is stopped while the track is still loading. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged |
 
 ##### Kids' coding and learning platforms
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4247](https://github.com/mit-cml/appinventor-sources/pull/4247) | The number block no longer turns a negative number or fraction into broken code when its base is changed. | Merged 2026 |
-| [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10682](https://github.com/RaspberryPiFoundation/blockly/pull/10682) | Duplicating a nested block no longer pushes the original stack away. | Merged 2026 |
-| [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10706](https://github.com/RaspberryPiFoundation/blockly/pull/10706) | Dropdown options that share a first word are shortened the same way whatever their order. | Merged 2026 |
-| [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#15894](https://github.com/learningequality/kolibri/pull/15894) | Coach notifications reject an invalid result limit with a clear error instead of a server error. | Merged 2026 |
+| [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4247](https://github.com/mit-cml/appinventor-sources/pull/4247) | The number block no longer turns a negative number or fraction into broken code when its base is changed. | Merged |
+| [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10682](https://github.com/RaspberryPiFoundation/blockly/pull/10682) | Duplicating a nested block no longer pushes the original stack away. | Merged |
+| [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10706](https://github.com/RaspberryPiFoundation/blockly/pull/10706) | Dropdown options that share a first word are shortened the same way whatever their order. | Merged |
+| [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#15894](https://github.com/learningequality/kolibri/pull/15894) | Coach notifications reject an invalid result limit with a clear error instead of a server error. | Merged |
 | [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#16178](https://github.com/learningequality/kolibri/pull/16178) | Listing a group twice in an assignment no longer causes a server error. | Open |
 
 ##### Spaced repetition learning
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#482](https://github.com/open-spaced-repetition/fsrs-rs/pull/482) | Upgrades the scheduler's random number libraries, with seeded results unchanged. | Merged 2026 |
-| [FSRS](https://github.com/open-spaced-repetition/py-fsrs) [#159](https://github.com/open-spaced-repetition/py-fsrs/pull/159) | Randomly spread review intervals always stay inside their intended range of days. | Merged 2026 |
-| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#489](https://github.com/open-spaced-repetition/fsrs-rs/pull/489) | Review costs no longer overflow and come out far too low for very large review histories. | Merged 2026 |
-| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#493](https://github.com/open-spaced-repetition/fsrs-rs/pull/493) | The review simulator ignores cramming and no longer crashes on a review with no rating. | Merged 2026 |
-| [AnkiConnect](https://github.com/FooSoft/anki-connect) [#416](https://github.com/FooSoft/anki-connect/pull/416) | Removing or replacing a tag that contains a space works the same way adding one does. | Merged 2026 |
-| [AnkiConnect](https://git.sr.ht/~foosoft/anki-connect) [commit 6164dd7](https://git.sr.ht/~foosoft/anki-connect/commit/6164dd793835dc962610c6a1b2c780f21f8ccdd5) | Note type names that differ only in case are refused, instead of silently creating a broken "name+" field. Sent as a patch; committed by the maintainer with me as author. | Merged 2026 (credited commit) |
-| [AnkiConnect](https://github.com/FooSoft/anki-connect) [commit f0d96a8](https://github.com/FooSoft/anki-connect/commit/f0d96a8ac904c268e3ccde29f107aabfef2d2e4b) | Adding a tag a note already has no longer re-saves the note. Sent as a patch; committed by the maintainer with me as author. | Merged 2026 (credited commit) |
+| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#482](https://github.com/open-spaced-repetition/fsrs-rs/pull/482) | Upgrades the scheduler's random number libraries, with seeded results unchanged. | Merged |
+| [FSRS](https://github.com/open-spaced-repetition/py-fsrs) [#159](https://github.com/open-spaced-repetition/py-fsrs/pull/159) | Randomly spread review intervals always stay inside their intended range of days. | Merged |
+| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#489](https://github.com/open-spaced-repetition/fsrs-rs/pull/489) | Review costs no longer overflow and come out far too low for very large review histories. | Merged |
+| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#493](https://github.com/open-spaced-repetition/fsrs-rs/pull/493) | The review simulator ignores cramming and no longer crashes on a review with no rating. | Merged |
+| [AnkiConnect](https://github.com/FooSoft/anki-connect) [#416](https://github.com/FooSoft/anki-connect/pull/416) | Removing or replacing a tag that contains a space works the same way adding one does. | Merged |
+| [AnkiConnect](https://git.sr.ht/~foosoft/anki-connect) [commit 6164dd7](https://git.sr.ht/~foosoft/anki-connect/commit/6164dd793835dc962610c6a1b2c780f21f8ccdd5) | Note type names that differ only in case are refused, instead of silently creating a broken "name+" field. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
+| [AnkiConnect](https://github.com/FooSoft/anki-connect) [commit f0d96a8](https://github.com/FooSoft/anki-connect/commit/f0d96a8ac904c268e3ccde29f107aabfef2d2e4b) | Adding a tag a note already has no longer re-saves the note. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
 
 ##### Text, translation and AI environments
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged 2026 |
-| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged 2026 |
-| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged 2026 |
+| [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged |
+| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
+| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
 
 <details>
 <summary>In review</summary>
