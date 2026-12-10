@@ -29,6 +29,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10682](https://github.com/RaspberryPiFoundation/blockly/pull/10682) | Duplicating a nested block no longer pushes the original stack away. | Merged |
 | [Raspberry Pi Foundation Blockly](https://github.com/RaspberryPiFoundation/blockly) [#10706](https://github.com/RaspberryPiFoundation/blockly/pull/10706) | Dropdown options that share a first word are shortened the same way whatever their order. | Merged |
 | [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#15894](https://github.com/learningequality/kolibri/pull/15894) | Coach notifications reject an invalid result limit with a clear error instead of a server error. | Merged |
+| [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#16178](https://github.com/learningequality/kolibri/pull/16178) | Listing a group twice in an assignment no longer causes a server error. | Merged |
 
 ##### Spaced repetition learning
 
@@ -70,7 +71,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Harbor](https://github.com/harbor-framework/harbor) [#3751](https://github.com/harbor-framework/harbor/pull/3751) | The terminus-2 agent now says tmux is missing instead of "Error: None" in an offline task. | Open |
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Open |
-| [Learning Equality Kolibri](https://github.com/learningequality/kolibri) [#16178](https://github.com/learningequality/kolibri/pull/16178) | Listing a group twice in an assignment no longer causes a server error. | Open |
 
 </details>
 
