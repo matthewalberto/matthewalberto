@@ -39,6 +39,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [FSRS](https://github.com/open-spaced-repetition/py-fsrs) [#159](https://github.com/open-spaced-repetition/py-fsrs/pull/159) | Randomly spread review intervals always stay inside their intended range of days. | Merged |
 | [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#489](https://github.com/open-spaced-repetition/fsrs-rs/pull/489) | Review costs no longer overflow and come out far too low for very large review histories. | Merged |
 | [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#493](https://github.com/open-spaced-repetition/fsrs-rs/pull/493) | The review simulator ignores cramming and no longer crashes on a review with no rating. | Merged |
+| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#496](https://github.com/open-spaced-repetition/fsrs-rs/pull/496) | The review simulator now counts Anki's Grade Now answers when it learns how you answer cards, instead of ignoring them. | Merged |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [#416](https://github.com/FooSoft/anki-connect/pull/416) | Removing or replacing a tag that contains a space works the same way adding one does. | Merged |
 | [AnkiConnect](https://git.sr.ht/~foosoft/anki-connect) [commit 6164dd7](https://git.sr.ht/~foosoft/anki-connect/commit/6164dd793835dc962610c6a1b2c780f21f8ccdd5) | Note type names that differ only in case are refused, instead of silently creating a broken "name+" field. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [commit f0d96a8](https://github.com/FooSoft/anki-connect/commit/f0d96a8ac904c268e3ccde29f107aabfef2d2e4b) | Adding a tag a note already has no longer re-saves the note. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
@@ -58,7 +59,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 
 | Project | What the fix does | Status |
 |---|---|---|
-| [FSRS](https://github.com/open-spaced-repetition/fsrs-rs) [#496](https://github.com/open-spaced-repetition/fsrs-rs/pull/496) | The review simulator now counts Anki's Grade Now answers when it learns how you answer cards, instead of ignoring them. | Open |
 | [Anki](https://github.com/ankitects/anki) [#5913](https://github.com/ankitects/anki/pull/5913) | Images copied from apps like Discord now paste as the real image instead of a broken link. | Open |
 | [Anki](https://github.com/ankitects/anki) [#5957](https://github.com/ankitects/anki/pull/5957) | Regex searches keep their quotes when Anki tidies the search bar, so they no longer need re-typing. | Open |
 | [Google Flutter](https://github.com/flutter/packages) [#13801](https://github.com/flutter/packages/pull/13801) | Google's Material date and time picker themes can now be copied with the app's own input decoration theme, which before did not compile. | Open |
