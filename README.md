@@ -44,13 +44,19 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [AnkiConnect](https://git.sr.ht/~foosoft/anki-connect) [commit 6164dd7](https://git.sr.ht/~foosoft/anki-connect/commit/6164dd793835dc962610c6a1b2c780f21f8ccdd5) | Note type names that differ only in case are refused, instead of silently creating a broken "name+" field. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [commit f0d96a8](https://github.com/FooSoft/anki-connect/commit/f0d96a8ac904c268e3ccde29f107aabfef2d2e4b) | Adding a tag a note already has no longer re-saves the note. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
 
-##### Text, translation and AI environments
+##### Text and translation
 
 | Project | What the fix does | Status |
 |---|---|---|
 | [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged |
 | [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
+
+##### AI gaming environments for reinforcement learning
+
+| Project | What the fix does | Status |
+|---|---|---|
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
 
 <details>
 <summary>In review</summary>
@@ -70,7 +76,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [TextArena](https://github.com/TextArena/TextArena) [#218](https://github.com/TextArena/TextArena/pull/218) | The SpellingBee word game now gives players the full set of distinct letters it promises, favoring common letters, instead of as few as 4 of 7. | Open |
 | [Harbor](https://github.com/harbor-framework/harbor) [#3751](https://github.com/harbor-framework/harbor/pull/3751) | The terminus-2 agent now says tmux is missing instead of "Error: None" in an offline task. | Open |
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
-| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
 | [Mozilla moz-l10n](https://github.com/mozilla/moz-l10n) [#256](https://github.com/mozilla/moz-l10n/pull/256) | Mozilla's translation file library now reads a plural message the same way again after writing it out, instead of treating it as changed. | Open |
 
 </details>
