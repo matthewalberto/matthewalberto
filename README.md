@@ -21,6 +21,13 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged |
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged |
 
+##### AI gaming environments for reinforcement learning
+
+| Project | What the fix does | Status |
+|---|---|---|
+| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
+
 ##### Kids' coding and learning platforms
 
 | Project | What the fix does | Status |
@@ -50,13 +57,6 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 |---|---|---|
 | [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged |
 | [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
-
-##### AI gaming environments for reinforcement learning
-
-| Project | What the fix does | Status |
-|---|---|---|
-| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
-| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
 
 <details>
 <summary>In review</summary>
