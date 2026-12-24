@@ -78,6 +78,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
 | [Mozilla moz-l10n](https://github.com/mozilla/moz-l10n) [#256](https://github.com/mozilla/moz-l10n/pull/256) | Mozilla's translation file library now reads a plural message the same way again after writing it out, instead of treating it as changed. | Open |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Open |
+| [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) [#670](https://github.com/open-spaced-repetition/ts-fsrs/pull/670) | Review intervals stay near the maximum the learner sets, instead of landing far below it. | Open |
 
 </details>
 
