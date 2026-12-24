@@ -80,6 +80,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Open |
 | [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) [#670](https://github.com/open-spaced-repetition/ts-fsrs/pull/670) | Review intervals stay near the maximum the learner sets, instead of landing far below it. | Open |
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4353](https://github.com/flame-engine/flame/pull/4353) | Disabled buttons ignore taps properly and no longer look stuck down when enabled again. | Open |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Open |
 
 </details>
 
