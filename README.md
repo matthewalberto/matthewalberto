@@ -85,6 +85,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11836](https://github.com/microsoft/pxt/pull/11836) | Times such as "3 months ago" use the right plural in each language. | Open |
+| [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4342](https://github.com/mit-cml/appinventor-sources/pull/4342) | The check for repeated dictionary keys no longer crashes on variable keys or confuses two components. | Open |
 
 </details>
 
