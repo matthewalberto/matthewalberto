@@ -20,6 +20,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4256](https://github.com/flame-engine/flame/pull/4256) | Background music stays stopped when it is stopped while the track is still loading. | Merged |
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4261](https://github.com/flame-engine/flame/pull/4261) | A music track that finishes loading late no longer replaces a newer one. | Merged |
 | [Flame Game Engine](https://github.com/flame-engine/flame) [#4307](https://github.com/flame-engine/flame/pull/4307) | Background music stays silent when the game is paused or in the background while a track loads. | Merged |
+| [Flame Game Engine](https://github.com/flame-engine/flame) [#4353](https://github.com/flame-engine/flame/pull/4353) | Disabled buttons ignore taps properly and no longer look stuck down when enabled again. | Merged |
 
 ##### AI gaming environments for reinforcement learning
 
@@ -79,7 +80,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Mozilla moz-l10n](https://github.com/mozilla/moz-l10n) [#256](https://github.com/mozilla/moz-l10n/pull/256) | Mozilla's translation file library now reads a plural message the same way again after writing it out, instead of treating it as changed. | Open |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Open |
 | [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) [#670](https://github.com/open-spaced-repetition/ts-fsrs/pull/670) | Review intervals stay near the maximum the learner sets, instead of landing far below it. | Open |
-| [Flame Game Engine](https://github.com/flame-engine/flame) [#4353](https://github.com/flame-engine/flame/pull/4353) | Disabled buttons ignore taps properly and no longer look stuck down when enabled again. | Open |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Open |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [#420](https://github.com/FooSoft/anki-connect/pull/420) | Reading the review history of thousands of cards takes seconds again instead of minutes. | Open |
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
