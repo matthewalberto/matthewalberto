@@ -83,6 +83,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Open |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [#420](https://github.com/FooSoft/anki-connect/pull/420) | Reading the review history of thousands of cards takes seconds again instead of minutes. | Open |
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
+| [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 
 </details>
 
