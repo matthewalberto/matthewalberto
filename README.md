@@ -86,6 +86,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11836](https://github.com/microsoft/pxt/pull/11836) | Times such as "3 months ago" use the right plural in each language. | Open |
 | [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4342](https://github.com/mit-cml/appinventor-sources/pull/4342) | The check for repeated dictionary keys no longer crashes on variable keys or confuses two components. | Open |
+| [Google BudouX](https://github.com/google/budoux) [#1628](https://github.com/google/budoux/pull/1628) | Splitting text in a web page no longer crashes on sites built with webpack or Vite. | Open |
 
 </details>
 
