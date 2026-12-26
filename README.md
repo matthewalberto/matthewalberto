@@ -58,8 +58,8 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | Project | What the fix does | Status |
 |---|---|---|
 | [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged |
-| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Merged |
+| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
 
 <details>
 <summary>In review</summary>
