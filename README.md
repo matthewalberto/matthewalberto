@@ -88,6 +88,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4342](https://github.com/mit-cml/appinventor-sources/pull/4342) | The check for repeated dictionary keys no longer crashes on variable keys or confuses two components. | Open |
 | [Google BudouX](https://github.com/google/budoux) [#1628](https://github.com/google/budoux/pull/1628) | Splitting text in a web page no longer crashes on sites built with webpack or Vite. | Open |
 | [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#605](https://github.com/microsoft/TypeChat/pull/605) | The AI model is now told which dictionary keys are allowed, instead of being told any key is fine and then having its answer rejected. | Open |
+| [Microsoft PyRIT](https://github.com/microsoft/PyRIT) [#5671](https://github.com/microsoft/PyRIT/pull/5671) | Phone photos stay upright when the AI safety testing toolkit edits them, instead of turning sideways. | Open |
 
 </details>
 
