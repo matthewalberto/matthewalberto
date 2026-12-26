@@ -51,6 +51,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [#416](https://github.com/FooSoft/anki-connect/pull/416) | Removing or replacing a tag that contains a space works the same way adding one does. | Merged |
 | [AnkiConnect](https://git.sr.ht/~foosoft/anki-connect) [commit 6164dd7](https://git.sr.ht/~foosoft/anki-connect/commit/6164dd793835dc962610c6a1b2c780f21f8ccdd5) | Note type names that differ only in case are refused, instead of silently creating a broken "name+" field. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
 | [AnkiConnect](https://github.com/FooSoft/anki-connect) [commit f0d96a8](https://github.com/FooSoft/anki-connect/commit/f0d96a8ac904c268e3ccde29f107aabfef2d2e4b) | Adding a tag a note already has no longer re-saves the note. Sent as a patch; committed by the maintainer with me as author. | Merged (credited commit) |
+| [AnkiConnect](https://github.com/FooSoft/anki-connect) [#420](https://github.com/FooSoft/anki-connect/pull/420) | Reading the review history of thousands of cards takes seconds again instead of minutes. | Merged |
 
 ##### Text and translation
 
@@ -81,7 +82,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Open |
 | [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) [#670](https://github.com/open-spaced-repetition/ts-fsrs/pull/670) | Review intervals stay near the maximum the learner sets, instead of landing far below it. | Open |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Open |
-| [AnkiConnect](https://github.com/FooSoft/anki-connect) [#420](https://github.com/FooSoft/anki-connect/pull/420) | Reading the review history of thousands of cards takes seconds again instead of minutes. | Open |
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11836](https://github.com/microsoft/pxt/pull/11836) | Times such as "3 months ago" use the right plural in each language. | Open |
