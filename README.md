@@ -93,6 +93,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Google libphonenumber](https://github.com/google/libphonenumber) [#4139](https://github.com/google/libphonenumber/pull/4139) | Phone numbers typed with the wide plus sign of a Japanese or Chinese keyboard are now formatted as you type. | Open |
 | [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#608](https://github.com/microsoft/TypeChat/pull/608) | The AI model is now told that a field is required when only a description or a limit was attached to it, instead of being told it can leave the field out. | Open |
 | [Google BudouX](https://github.com/google/budoux) [#1631](https://github.com/google/budoux/pull/1631) | The Java version no longer crashes in Android apps that shrink their code for release. | Open |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1674](https://github.com/Farama-Foundation/PettingZoo/pull/1674) | Closing one game no longer stops the other open games from drawing. | Open |
 
 </details>
 
