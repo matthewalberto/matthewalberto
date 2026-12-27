@@ -91,7 +91,7 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) [#5671](https://github.com/microsoft/PyRIT/pull/5671) | Phone photos stay upright when the AI safety testing toolkit edits them, instead of turning sideways. | Open |
 | [Google LangExtract](https://github.com/google/langextract) [#725](https://github.com/google/langextract/pull/725) | A number such as 10.50 keeps its exact form, so it can be found again in the source document. | Open |
 | [Google libphonenumber](https://github.com/google/libphonenumber) [#4139](https://github.com/google/libphonenumber/pull/4139) | Phone numbers typed with the wide plus sign of a Japanese or Chinese keyboard are now formatted as you type. | Open |
-| [Microsoft TypeChat](https://github.com/microsoft/TypeChat) | [#608](https://github.com/microsoft/TypeChat/pull/608) | The AI model is now told that a field is required when only a description or a limit was attached to it, instead of being told it can leave the field out. | Open |
+| [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#608](https://github.com/microsoft/TypeChat/pull/608) | The AI model is now told that a field is required when only a description or a limit was attached to it, instead of being told it can leave the field out. | Open |
 
 </details>
 
