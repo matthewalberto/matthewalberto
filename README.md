@@ -28,6 +28,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 |---|---|---|
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
+| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Merged |
 
 ##### Kids' coding and learning platforms
 
@@ -58,6 +59,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | Project | What the fix does | Status |
 |---|---|---|
 | [Google BudouX](https://github.com/google/budoux) [#1565](https://github.com/google/budoux/pull/1565) | The line breaker for Chinese, Japanese and Thai no longer splits a character from its accent mark or breaks an emoji. | Merged |
+| [Google BudouX](https://github.com/google/budoux) [#1628](https://github.com/google/budoux/pull/1628) | Splitting text in a web page no longer crashes on sites built with webpack or Vite. | Merged |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | Sending the training log to a file now works in Jupyter notebooks. | Merged |
 | [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
 
@@ -81,12 +83,10 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
 | [Mozilla moz-l10n](https://github.com/mozilla/moz-l10n) [#256](https://github.com/mozilla/moz-l10n/pull/256) | Mozilla's translation file library now reads a plural message the same way again after writing it out, instead of treating it as changed. | Open |
 | [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) [#670](https://github.com/open-spaced-repetition/ts-fsrs/pull/670) | Review intervals stay near the maximum the learner sets, instead of landing far below it. | Open |
-| [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Open |
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11836](https://github.com/microsoft/pxt/pull/11836) | Times such as "3 months ago" use the right plural in each language. | Open |
 | [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4342](https://github.com/mit-cml/appinventor-sources/pull/4342) | The check for repeated dictionary keys no longer crashes on variable keys or confuses two components. | Open |
-| [Google BudouX](https://github.com/google/budoux) [#1628](https://github.com/google/budoux/pull/1628) | Splitting text in a web page no longer crashes on sites built with webpack or Vite. | Open |
 | [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#605](https://github.com/microsoft/TypeChat/pull/605) | The AI model is now told which dictionary keys are allowed, instead of being told any key is fine and then having its answer rejected. | Open |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) [#5671](https://github.com/microsoft/PyRIT/pull/5671) | Phone photos stay upright when the AI safety testing toolkit edits them, instead of turning sideways. | Open |
 | [Google LangExtract](https://github.com/google/langextract) [#725](https://github.com/google/langextract/pull/725) | A number such as 10.50 keeps its exact form, so it can be found again in the source document. | Open |
