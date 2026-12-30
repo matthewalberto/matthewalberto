@@ -27,6 +27,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | Project | What the fix does | Status |
 |---|---|---|
 | [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#562](https://github.com/Farama-Foundation/Minigrid/pull/562) | A grid-world state gets the same hash after the agent walks away and back. | Merged |
+| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Merged |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1580](https://github.com/Farama-Foundation/PettingZoo/pull/1580) | Turning a turn-based game into a parallel one now tells you which player moves first after a reset, and no longer writes that note into the original game's data. | Merged |
 | [Farama PettingZoo](https://github.com/Farama-Foundation/PettingZoo) [#1632](https://github.com/Farama-Foundation/PettingZoo/pull/1632) | The four scripts that let a person play a game by keyboard no longer crash. | Merged |
 
@@ -82,7 +83,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [TextArena](https://github.com/TextArena/TextArena) [#221](https://github.com/TextArena/TextArena/pull/221) | The triangle peg-jumping game now allows only straight-line jumps, so it no longer accepts impossible moves or ends a game while a move is still left. | Open |
 | [TextArena](https://github.com/TextArena/TextArena) [#218](https://github.com/TextArena/TextArena/pull/218) | The SpellingBee word game now gives players the full set of distinct letters it promises, favoring common letters, instead of as few as 4 of 7. | Open |
 | [Harbor](https://github.com/harbor-framework/harbor) [#3751](https://github.com/harbor-framework/harbor/pull/3751) | The terminus-2 agent now says tmux is missing instead of "Error: None" in an offline task. | Open |
-| [Farama Minigrid](https://github.com/Farama-Foundation/Minigrid) [#584](https://github.com/Farama-Foundation/Minigrid/pull/584) | In the go-to-object game, pressing done now counts only next to where the target is now, so moving the target away no longer earns the reward. | Open |
 | [Mozilla moz-l10n](https://github.com/mozilla/moz-l10n) [#256](https://github.com/mozilla/moz-l10n/pull/256) | Mozilla's translation file library now reads a plural message the same way again after writing it out, instead of treating it as changed. | Open |
 | [Mozilla moz.l10n](https://github.com/mozilla/moz-l10n) [#257](https://github.com/mozilla/moz-l10n/pull/257) | The JavaScript and Python parsers now read Xcode plural placeholders the same way. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
