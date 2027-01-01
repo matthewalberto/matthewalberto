@@ -39,8 +39,8 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Google BudouX](https://github.com/google/budoux) [#1628](https://github.com/google/budoux/pull/1628) | Splitting text in a web page no longer crashes on sites built with webpack or Vite. | Merged |
 | [Google BudouX](https://github.com/google/budoux) [#1631](https://github.com/google/budoux/pull/1631) | The Java version no longer crashes in Android apps that shrink their code for release. | Merged |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | In Google's tokenizer for language models, sending the training log to a file now works in Jupyter notebooks. | Merged |
-| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
 | [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#605](https://github.com/microsoft/TypeChat/pull/605) | The AI model is now told which dictionary keys are allowed, instead of being told any key is fine and then having its answer rejected. | Merged |
+| [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
 
 ##### Kids' coding and learning platforms
 
