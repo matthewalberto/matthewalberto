@@ -40,6 +40,7 @@ Fixes merged into tools that games and learning apps are built on. Each one star
 | [Google BudouX](https://github.com/google/budoux) [#1631](https://github.com/google/budoux/pull/1631) | The Java version no longer crashes in Android apps that shrink their code for release. | Merged |
 | [Google SentencePiece](https://github.com/google/sentencepiece) [#1418](https://github.com/google/sentencepiece/pull/1418) | In Google's tokenizer for language models, sending the training log to a file now works in Jupyter notebooks. | Merged |
 | [Mozilla Pontoon](https://github.com/mozilla/pontoon) [#4691](https://github.com/mozilla/pontoon/pull/4691) | The translation platform's API description gives the right type for every field. | Merged |
+| [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#605](https://github.com/microsoft/TypeChat/pull/605) | The AI model is now told which dictionary keys are allowed, instead of being told any key is fine and then having its answer rejected. | Merged |
 
 ##### Kids' coding and learning platforms
 
@@ -88,7 +89,6 @@ Pull requests still waiting for a maintainer. They move up into the tables above
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11835](https://github.com/microsoft/pxt/pull/11835) | Help pages show the function name people type instead of an internal one. | Open |
 | [Microsoft MakeCode](https://github.com/microsoft/pxt) [#11836](https://github.com/microsoft/pxt/pull/11836) | Times such as "3 months ago" use the right plural in each language. | Open |
 | [MIT App Inventor](https://github.com/mit-cml/appinventor-sources) [#4342](https://github.com/mit-cml/appinventor-sources/pull/4342) | The check for repeated dictionary keys no longer crashes on variable keys or confuses two components. | Open |
-| [Microsoft TypeChat](https://github.com/microsoft/TypeChat) [#605](https://github.com/microsoft/TypeChat/pull/605) | The AI model is now told which dictionary keys are allowed, instead of being told any key is fine and then having its answer rejected. | Merged |
 | [Microsoft PyRIT](https://github.com/microsoft/PyRIT) [#5671](https://github.com/microsoft/PyRIT/pull/5671) | Phone photos stay upright when the AI safety testing toolkit edits them, instead of turning sideways. | Open |
 | [Google LangExtract](https://github.com/google/langextract) [#725](https://github.com/google/langextract/pull/725) | A number such as 10.50 keeps its exact form, so it can be found again in the source document. | Open |
 | [Google libphonenumber](https://github.com/google/libphonenumber) [#4139](https://github.com/google/libphonenumber/pull/4139) | Phone numbers typed with the wide plus sign of a Japanese or Chinese keyboard are now formatted as you type. | Open |
